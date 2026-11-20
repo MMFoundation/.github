@@ -46,11 +46,12 @@
         原生 macOS 截图工具：截图、录屏、标注、贴图和端侧 OCR，常驻菜单栏时几乎不耗电。
       </p>
       <p>
-        <img src="https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%B0%9A%E6%9C%AA%E5%8F%91%E5%B8%83-f5a623" alt="状态：尚未发布">
+        <a href="https://github.com/MMFoundation/OhMyShot/releases/latest"><img src="https://img.shields.io/github/v/release/MMFoundation/OhMyShot?label=latest&color=3D7FEA" alt="最新版本"></a>
         <img src="https://img.shields.io/badge/macOS_26%2B-Apple_silicon-111111?logo=apple&logoColor=white" alt="macOS 26 或更高版本，Apple 芯片">
       </p>
       <p>
-        <a href="https://github.com/MMFoundation/ohmyshot#build-and-run"><b>从源代码构建</b></a>&ensp;·&ensp;
+        <a href="https://www.ohmyshot.org/download"><b>免费下载</b></a>&ensp;·&ensp;
+        <a href="https://www.ohmyshot.org/zh/">官网</a>&ensp;·&ensp;
         <a href="https://github.com/MMFoundation/ohmyshot">源代码</a>&ensp;·&ensp;
         <a href="https://github.com/MMFoundation/ohmyshot/blob/main/CHANGELOG.md">更新日志</a>&ensp;·&ensp;
         <a href="https://mmfoundation.dev/discord">Discord</a>
